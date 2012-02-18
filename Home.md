@@ -41,11 +41,11 @@ Note: Adding Offline Sessions is NOT allowed when another user (Admin) is "Logge
 Depending on the Attendance Tracking Mode setting, a Register instance will track activities in:
 1. "_This Course only_": only current Course (the Course the Register is in)
 1. "_All Courses in the same Category_": the current Course AND all other Courses directly in the SAME Category (if a hierarchy of category exists, Courses in parent, sibling or child Categories are NOT tracked).
-1. "_All Courses linked by Course meta link_": (this is the pre 2.0 Meta-Course) the current Course and all courses  that have a Meta-link with this Course
+1. "_All Courses linked by Course meta link_": (this is the pre 2.0 Meta-Course) the current Course and all courses  that have a Meta-link with this Course (See also [[Meta-Courses-tracking]])
 
 ### TRACKED USERS
 The Register do not record activity of all Users in the tracked Courses.
-Only Users with 'mod/attendanceregister:tracked' Capability in the Course context will be tracked.
+Only Users with 'mod/attendanceregister:tracked' Capability in the Course context will be tracked (See also [[Meta-Courses-tracking]]).
 By default only Students have this Capability.
 
 ### STUDENT VIEW
