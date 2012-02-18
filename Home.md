@@ -70,10 +70,17 @@ Please also note that buttons disappear when printed :)
 
 ### CAPABILITIES
 This Activity Module defines these custom Capabilities:
-* mod/attendanceregister:tracked (Default: Allow for Students only) Determine if the User's activity will be tracked by the Register
-* mod/attendanceregister:viewownregister (Default: Allow for all roles) Allow the User to view his/her own calculated Sessions
-* mod/attendanceregister:viewotherregisters (Default: Allow for Teachers and Admins)  Allow to view other User's Sessions and the list of tracked Users
-* mod/attendanceregister:addownofflinesess (Default: Allow for all roles) Determine if the User may insert his/her own Offline Sessions. Note that adding Offline Sessions is explicitely disallowed when "Logged in as..." another User
-* mod/attendanceregister:addownofflinesess (Default: Allow for Students) Allow deleting an Offline Session he/she previously entered.
-* mod/attendanceregister:deleteotherofflinesess (Default: Disabled for all) Allow deleting an Offline Session of another User ("mod/attendanceregister:viewotherregisters" is also needed, to view the other's session before deleting it)
-* mod/attendanceregister:recalcsessions ( Default: Allow for Teachers and Admins) Allow to force-Recalculate online Sessions. If a User may view other's Sessions ("mod/attendanceregister:viewotherregisters") may recalculate for all Users, otherwise may recalculate only his/her own  sessions.
+
+* **mod/attendanceregister:tracked** (Default: Allow for Students only) Determine if the User's activity will be tracked by the Register
+
+* **mod/attendanceregister:viewownregister** (Default: Allow for all roles) Allow the User to view his/her own calculated Sessions
+
+* **mod/attendanceregister:viewotherregisters** (Default: Allow for Teachers and Admins)  Allow to view other User's Sessions and the list of tracked Users
+
+* **mod/attendanceregister:addownofflinesess** (Default: Allow for all roles) Determine if the User may insert his/her own Offline Sessions. Note that adding Offline Sessions is explicitely disallowed when "Logged in as..." another User
+
+* **mod/attendanceregister:addownofflinesess** (Default: Allow for Students) Allow deleting an Offline Session he/she previously entered.
+
+* **mod/attendanceregister:deleteotherofflineses**s (Default: Disabled for all) Allow deleting an Offline Session of another User ("mod/attendanceregister:viewotherregisters" is also needed, to view the other's session before deleting it)
+
+* **mod/attendanceregister:recalcsessions** ( Default: Allow for Teachers, Managers and Admins) Allow to force-Recalculate online Sessions. If a User may view other's Sessions ("mod/attendanceregister:viewotherregisters") may recalculate for all Users, otherwise may recalculate only his/her own  sessions.
