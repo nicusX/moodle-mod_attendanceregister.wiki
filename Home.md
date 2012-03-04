@@ -10,6 +10,7 @@ When longer than Session Timeout elapse (there could be days between two visits)
 
 ### SESSION TIMEOUT
 Session Timeout may be configured.
+
 Default is 30 mins. This is an average value usually good, even if overestimates a little the session's duration.
 If configured too short, real long sessions of work will break in many shorter sessions.
 On the contrary, if the value is too long it will highly overestimate the sessions.
