@@ -15,7 +15,7 @@ If configured too short, real long sessions of work will break in many shorter s
 On the contrary, if the value is too long it will highly overestimate the sessions.
 
 ### ONLINE SESSIONS CALCULATION
-Online Sessions are batch-calculated by a cron task, so they appear with a little delay.
+Online Sessions are batch-calculated by a cron task, so they appear with a [delay](Online-Session-delay).
 Also, an online Session is not created until the User is still logged in (i.e. less Session Timeout since the last recorded activity).
 
 ### OFFLINE SESSIONS
