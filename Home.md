@@ -73,6 +73,7 @@ Before rel.2.2.1, if older Log entries are deleted (as in many big sites), force
 **Since rel.2.2.1**, Session recalculation may also be scheduled for execution by the next
 cron, instead of executing immediately.
 This could be better for very crowded Courses.
+Note: recalculation is automatically scheduled when you change Session Timeout setting of the Register instance.
 
 ### PRINTABLE VERSION
 Printable versions are special version of Users list and User's detail pages, formatted for printing.
