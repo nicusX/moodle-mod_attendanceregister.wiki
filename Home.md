@@ -36,7 +36,10 @@ Offline Sessions may be always deleted by the owner, later.
 Offline work self-certification may be usefull if "bureaucracy" requires the Student to log every off-classroom activity, including but not limited to online (for example, some UE funded courses).
 If bureaucracy needs a paper log too ;) a printable version is also available (see below)
 
-Note: Adding Offline Sessions is NOT allowed when another user (Admin) is "Logged in as..." the tracked User.
+Note 1: Adding Offline Sessions is NOT allowed when another user (Admin) is "Logged
+in as..." the tracked User.
+Note 2: [since rel.2.2.1] Adding Offile Sessions for another user is allowed only with
+the mod/attendanceregister:addotherofflinesess capability (Denied by default)
 
 ### TRACKED COURSES
 Depending on the Attendance Tracking Mode setting, a Register instance will track activities in:
@@ -84,4 +87,6 @@ This Activity Module defines these custom Capabilities:
 
 * **mod/attendanceregister:deleteotherofflineses**s (Default: Disabled for all) Allow deleting an Offline Session of another User ("mod/attendanceregister:viewotherregisters" is also needed, to view the other's session before deleting it)
 
-* **mod/attendanceregister:recalcsessions** ( Default: Allow for Teachers, Managers and Admins) Allow to force-Recalculate online Sessions. If a User may view other's Sessions ("mod/attendanceregister:viewotherregisters") may recalculate for all Users, otherwise may recalculate only his/her own  sessions.
+* **mod/attendanceregister:recalcsessions** (Default: Allow for Teachers, Managers and Admins) Allow to force-Recalculate online Sessions. If a User may view other's Sessions ("mod/attendanceregister:viewotherregisters") may recalculate for all Users, otherwise may recalculate only his/her own  sessions.
+
+* **mod/attendanceregister:addotherofflinesess** [since rel.2.2.1] (Default: Disabled for all) Allow submitting an Offline Session for another User. "mod/attendanceregister:viewotherregisters" is also needed, to view the other's session before deleting it
