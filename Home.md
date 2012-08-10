@@ -38,7 +38,7 @@ If bureaucracy needs a paper log too ;) a printable version is also available (s
 
 Note 1: Adding Offline Sessions is NOT allowed when another user (Admin) is "Logged
 in as..." the tracked User.
-Note 2: [since rel.2.2.1] Adding Offile Sessions for another user is allowed only with
+Note 2: \[New in rel.2.2.1\] Adding Offile Sessions for another user is allowed only with
 the mod/attendanceregister:addotherofflinesess capability (Denied by default)
 
 ### TRACKED COURSES
@@ -89,4 +89,4 @@ This Activity Module defines these custom Capabilities:
 
 * **mod/attendanceregister:recalcsessions** (Default: Allow for Teachers, Managers and Admins) Allow to force-Recalculate online Sessions. If a User may view other's Sessions ("mod/attendanceregister:viewotherregisters") may recalculate for all Users, otherwise may recalculate only his/her own  sessions.
 
-* **mod/attendanceregister:addotherofflinesess** [since rel.2.2.1] (Default: Disabled for all) Allow submitting an Offline Session for another User. "mod/attendanceregister:viewotherregisters" is also needed, to view the other's session before deleting it
+* **mod/attendanceregister:addotherofflinesess** \[New in rel.2.2.1\] (Default: Disabled for all) Allow submitting an Offline Session for another User. "mod/attendanceregister:viewotherregisters" is also needed, to view the other's session before deleting it
