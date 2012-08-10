@@ -38,7 +38,7 @@ If bureaucracy needs a paper log too ;) a printable version is also available (s
 
 Note 1: Adding Offline Sessions is NOT allowed when another user (Admin) is "Logged
 in as..." the tracked User.
-Note 2: \[New in rel.2.2.1\] Adding Offile Sessions for another user is allowed only with
+Note 2: **(New in rel.2.2.1)** Adding Offile Sessions for another user is allowed only with
 the mod/attendanceregister:addotherofflinesess capability (Denied by default)
 
 ### TRACKED COURSES
@@ -65,6 +65,9 @@ This is normally not needed as Sessions and totals are calculated periodically b
 It is also a time and machine-load expensive operation, expecially for big Courses, so AVOID FORCE RECALCULATING SESSIONS.
 Recalculating Sessions is only needed when "Attendance Mode" or "Session Timeout" settings changes, as they influence the way Offline Sessions are estimated.
 
+Before rel.2.2.1, if older Log entries are deleted (as in many big sites), force-recalculating loose older Sessions.
+**Since rel.2.2.1** force-recalculation will never delete (nor recalculate) Sessions older than the oldest Log Entry of the User.
+
 Force Recalculating DOES NOT affect Offline Sessions.
 
 ### PRINTABLE VERSION
@@ -89,4 +92,4 @@ This Activity Module defines these custom Capabilities:
 
 * **mod/attendanceregister:recalcsessions** (Default: Allow for Teachers, Managers and Admins) Allow to force-Recalculate online Sessions. If a User may view other's Sessions ("mod/attendanceregister:viewotherregisters") may recalculate for all Users, otherwise may recalculate only his/her own  sessions.
 
-* **mod/attendanceregister:addotherofflinesess** \[New in rel.2.2.1\] (Default: Disabled for all) Allow submitting an Offline Session for another User. "mod/attendanceregister:viewotherregisters" is also needed, to view the other's session before deleting it
+* **mod/attendanceregister:addotherofflinesess** **(New in rel.2.2.1)** (Default: Disabled for all) Allow submitting an Offline Session for another User. "mod/attendanceregister:viewotherregisters" is also needed, to view the other's session before deleting it
