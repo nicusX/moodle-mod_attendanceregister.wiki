@@ -21,7 +21,7 @@ Default is 30 mins. This is an average value usually good, even if overestimates
 If configured too short, real long sessions of work will break in many shorter sessions.
 On the contrary, if the value is too long it will highly overestimate the sessions.
 
-### ONLINE SESSIONS CALCULATION
+### ONLINE SESSIONS CALCULATION AND UPDATING
 Online Sessions are batch-calculated by a cron task and after some time the last User's activity.
 So they appear in the Register with a [delay](Online-Session-delay).
 
