@@ -1,5 +1,22 @@
-### RELEASE 2.2.1 (2012081101)
+### RELEASE 2.3.1 (2012081202)
+Fixes
+* [#33] Incompatibilty with PostgreSQL on updating pendingRecalc flag
+* [#34] Error saving Offline Sessions if comments are disabled
+* Removed some PHP warning (normally not shown if debug=off)
+* Capability explicitely checked when saving an Offiline Session, so an error is
+  thrown if a security violation occurs (previously it just didn't save)
 
+New Features
+* [#27] Recalculation buttons have been moved to the Settings menu
+
+Minor Changes
+* Internal refactoring of view.php, removing some mess
+
+Others
+* Verified compatibility with Moodle 2.3.1+ (Build: 20120712)
+
+
+### RELEASE 2.2.1 (2012081101)
 Fixes
 * [#30] Offline Sessions Form shown even if Offline Sessions are disabled.
 * [#5] Recalculating sessions loose data if old Log Entries have been deleted.
