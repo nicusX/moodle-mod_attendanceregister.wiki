@@ -2,6 +2,12 @@ Attendance Register is an Activity Module for Moodle 2.x
 The purpose is calculating the time participants spend in a Course or a group of Courses.
 It actually does not have any "activity" to do, but extends standard Moodle Logging and Statistics, introducing the "time spent on Course" concept.
 
+Current release is 2.2.1.
+See Releases [Change log]
+
+
+# Features
+
 ### ONLINE SESSIONS
 Time spent online is calculated in Sessions.
 Sessions are somehow "guessed" using Moodle Log entries of the User referring the Courses tracked by the Register.
@@ -80,7 +86,7 @@ Printable versions are special version of Users list and User's detail pages, fo
 Also, some data shortened in standard view is fully shown in printable version.
 Please also note that buttons disappear when printed :)
 
-### CAPABILITIES
+## CAPABILITIES
 This Activity Module defines these custom Capabilities:
 
 * **mod/attendanceregister:tracked** (Default: Allow for Students only) Determine if the User's activity will be tracked by the Register
