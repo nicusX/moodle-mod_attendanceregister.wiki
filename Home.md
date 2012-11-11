@@ -23,7 +23,7 @@ On the contrary, if the value is too long it will highly overestimate the sessio
 
 ### ONLINE SESSIONS CALCULATION AND UPDATING
 Online Sessions are batch-calculated by a cron task and after some time the last User's activity.
-So they appear in the Register with a [delay](Online-Session-delay).
+So they appear in the Register **with a delay** (see: [Online-Session-delay]).
 
 ### OFFLINE SESSIONS
 "Offline" work sessions self-certification may be optionally enabled.
