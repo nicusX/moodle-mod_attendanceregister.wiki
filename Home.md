@@ -1,4 +1,5 @@
 Attendance Register is an Activity Module for Moodle 2.x 
+
 The purpose is calculating the time participants spend in a Course or a group of Courses.
 It actually does not have any "activity" to do, but extends standard Moodle Logging and Statistics, introducing the "time spent on Course" concept.
 
@@ -11,12 +12,13 @@ See Releases [[What's New]]
 ### ONLINE SESSIONS
 Time spent online is calculated in Sessions.
 Sessions are somehow "guessed" using Moodle Log entries of the User referring the Courses tracked by the Register.
+
 When between two consecutive Log entries elapse less than the Session Timeout, the User is considered to be continuously working online.
+
 When longer than Session Timeout elapse (there could be days between two visits) the User is considered to have logged out after ONE HALF the Session Timeout after the first Log entry, and than logged in again at the second.
 
 ### SESSION TIMEOUT
 Session Timeout may be configured.
-
 Default is 30 mins. This is an average value usually good, even if overestimates a little the session's duration.
 If configured too short, real long sessions of work will break in many shorter sessions.
 On the contrary, if the value is too long it will highly overestimate the sessions.
