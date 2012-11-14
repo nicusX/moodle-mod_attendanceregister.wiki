@@ -49,9 +49,9 @@ the mod/attendanceregister:addotherofflinesess capability (Denied by default)
 
 ### TRACKED COURSES
 Depending on the Attendance Tracking Mode setting, a Register instance will track activities in:
-* "_This Course only_": only current Course (the Course the Register is in)
-* "_All Courses in the same Category_": the current Course AND all other Courses directly in the SAME Category (if a hierarchy of category exists, Courses in parent, sibling or child Categories are NOT tracked). (See also [[Tracking-multiple-Courses-in-the-same-Category]]).
-* "_All Courses linked by Course meta link_": (this is the pre 2.0 Meta-Course) the current Course and all courses  that have a Meta-link with this Course (See also [[Meta-Courses-tracking]])
+* _This Course only_: only current Course (the Course the Register is in)
+* _All Courses in the same Category_: the current Course AND all other Courses directly in the SAME Category (if a hierarchy of category exists, Courses in parent, sibling or child Categories are NOT tracked). (See also [[Tracking-multiple-Courses-in-the-same-Category]]).
+* _All Courses linked by Course meta link_: (this is the pre 2.0 Meta-Course) the current Course and all courses  that have a Meta-link with this Course (See also [[Meta-Courses-tracking]])
 
 ### TRACKED USERS
 The Register do not record activity of all Users in the tracked Courses.
