@@ -11,21 +11,31 @@ See Releases [[What's New]]
 
 ### ONLINE SESSIONS
 Time spent online is calculated in Sessions.
-Sessions are somehow "guessed" using Moodle Log entries of the User referring the Courses tracked by the Register.
+Sessions are somehow "guessed" using the Moodle Log entries of the User referring the Courses tracked by the Register.
 
-When between two consecutive Log entries elapse less than the Session Timeout, the User is considered to be continuously working online.
+A _Session Timeout_ is used to calculate User's Sessions. 
 
-When longer than Session Timeout elapse (there could be days between two visits) the User is considered to have logged out after ONE HALF the Session Timeout after the first Log entry, and than logged in again at the second.
+When less time than _Session Timeout_ elapses between two consecutive Log entries of the same User, the User is considered to be continuously working online.
+
+When longer than _Session Timeout_ elapse (there could be days between two visits) the User is considered to have logged out after ONE HALF the Session Timeout after the first Log entry, and than logged in again at the second.
+
+Please note that a Register consider only the Log entries related to the Tracked Courses (see below), not all the Log entries of the User.
 
 ### SESSION TIMEOUT
 Session Timeout may be configured.
+
 Default is 30 mins. This is an average value usually good, even if overestimates a little the session's duration.
-If configured too short, real long sessions of work will break in many shorter sessions.
-On the contrary, if the value is too long it will highly overestimate the sessions.
+
+If the configured value is too short, real long sessions of work will break down in many shorter sessions.
+On the opposite, if the value set is too long, the module will highly overestimate the sessions.
 
 ### ONLINE SESSIONS CALCULATION AND UPDATING
-Online Sessions are batch-calculated by a cron task and after some time the last User's activity.
-So they appear in the Register **with a delay** (see: [[Online-Session-delay]]).
+* Online Sessions are batch-calculated by a cron task.
+* Also, a new Session will be created only some time after the last User's tracked activity.
+
+For these reasons, **Online Sessions will be shown in the Register with a delay** (see: [[Online-Session-delay]]).
+
+(this is not a bug; this is needed to correctly estimate the User's Session).
 
 ### OFFLINE SESSIONS
 "Offline" work sessions self-certification may be optionally enabled.
