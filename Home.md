@@ -32,10 +32,10 @@ This new Session will be marked "offline". The duration is added to the time gra
 The user may also add an additional Comment (optionally enabled, optionally mandatory :) ) and select a Course (this is meaningful only if the Register tracks multiple Courses - see below).
 
 Offline Sessions time must obey these rules:
-1. May not overlap any existing Session, either online or offline nor current online session
-1. May not be in the future
-1. Must be less than a given number of days ago ("Days back" setting)
-1. Must be shorted than 12 hours (!)
+* May not overlap any existing Session, either online or offline nor current online session
+* May not be in the future
+* Must be less than a given number of days ago ("Days back" setting)
+* Must be shorted than 12 hours (!)
 
 Offline Sessions may be always deleted by the owner, later.
 
@@ -49,9 +49,9 @@ the mod/attendanceregister:addotherofflinesess capability (Denied by default)
 
 ### TRACKED COURSES
 Depending on the Attendance Tracking Mode setting, a Register instance will track activities in:
-1. "_This Course only_": only current Course (the Course the Register is in)
-1. "_All Courses in the same Category_": the current Course AND all other Courses directly in the SAME Category (if a hierarchy of category exists, Courses in parent, sibling or child Categories are NOT tracked). (See also [[Tracking-multiple-Courses-in-the-same-Category]]).
-1. "_All Courses linked by Course meta link_": (this is the pre 2.0 Meta-Course) the current Course and all courses  that have a Meta-link with this Course (See also [[Meta-Courses-tracking]])
+* "_This Course only_": only current Course (the Course the Register is in)
+* "_All Courses in the same Category_": the current Course AND all other Courses directly in the SAME Category (if a hierarchy of category exists, Courses in parent, sibling or child Categories are NOT tracked). (See also [[Tracking-multiple-Courses-in-the-same-Category]]).
+* "_All Courses linked by Course meta link_": (this is the pre 2.0 Meta-Course) the current Course and all courses  that have a Meta-link with this Course (See also [[Meta-Courses-tracking]])
 
 ### TRACKED USERS
 The Register do not record activity of all Users in the tracked Courses.
