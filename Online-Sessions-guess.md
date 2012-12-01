@@ -23,9 +23,11 @@ Also, that a Register take account only of the Log entries related to the Tracke
 
 Session Timeout may be configured in each Attendance Register module instance.
 
-Default is 30 mins. This is an average value usually good, even if overestimates a little the session's duration.
+Default is 30 mins.
+This is an average value usually good for most of cases, but it overestimates a little the length of the Session.
 
-If the configured value is too short, real long sessions of work will break down in many shorter sessions.
-On the opposite, if the value set is too long, the module will highly overestimate the sessions.
+If set to a value too short, long sessions of work (eg. viewing a long video, reading a long document) will break down in many shorter sessions.
 
-Please not that Session Timeout used by the Register **has nothing to do** with the Moodle's HTTP session length.
+On the opposite, if the value is too long, the module will highly overestimate the sessions (with a timeout of 1 hour, if the user peek at a course for 5 minutes, a session of about 35 will be recorded)
+
+Please note that Session Timeout parameter used by the Register **has nothing to do** with the Moodle's HTTP session length.
