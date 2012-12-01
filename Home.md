@@ -6,7 +6,7 @@ It actually does not have any "activity" to do, but extends standard Moodle Logg
 Current release is 2.2.1.
 See Releases [[What's New]]
 
-Documentazione in Italiano? [Non c'è.](Documentazione-in-italiano)
+(Documentazione in Italiano? [Non c'è.](Documentazione-in-italiano) )
 
 # Features
 
