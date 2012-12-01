@@ -28,9 +28,15 @@ For these reasons, **Online Sessions show after a delay** (see: [[Online-Session
 
 ### OFFLINE SESSIONS
 "Offline" work sessions self-certification may be optionally enabled.
-If this feature is enable, when a tracked user enter the Register a he/she also have a form to enter a new Session of work.
-This new Session will be marked "offline". The duration is added to the time grand-total and online/offline subtotals are calculated.
-The user may also add an additional Comment (optionally enabled, optionally mandatory :) ) and select a Course (this is meaningful only if the Register tracks multiple Courses - see below).
+
+If enabled, in the Register page the tracked user has a form to record a new Session of work offline(and so, not automatically recorded as Online Session).
+
+This new Session is marked as "offline". 
+Its duration is added to the time grand-total and online/offline subtotals are calculated.
+
+The user may also add additional Comments (optionally enabled, optionally mandatory :) )
+
+If the Register is tracking multiple Courses (see below) the User may also select a Course related to her/his offline activity.
 
 Offline Sessions time must obey these rules:
 * May not overlap any existing Session, either online or offline nor current online session
@@ -40,11 +46,13 @@ Offline Sessions time must obey these rules:
 
 Offline Sessions may be always deleted by the owner, later.
 
-Offline work self-certification may be usefull if "bureaucracy" requires the Student to log every off-classroom activity, including but not limited to online (for example, some UE funded courses).
-If bureaucracy needs a paper log too ;) a printable version is also available (see below)
+Offline work self-certification may be usefull if "bureaucracy" requires the Student to log every off-classroom activity, including but not limited to the online activity.
+
+If bureaucracy needs a paper log too ;) a printable version is also available (see below).
 
 Note 1: Adding Offline Sessions is NOT allowed when another user (Admin) is "Logged
 in as..." the tracked User.
+
 Note 2: **(New in rel.2.2.1)** Adding Offile Sessions for another user is allowed only with
 the mod/attendanceregister:addotherofflinesess capability (Denied by default)
 
