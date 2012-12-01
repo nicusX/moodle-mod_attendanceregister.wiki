@@ -21,7 +21,7 @@ For more details see: [Online Sessions guess](Online-Sessions-guess)
 * Online Sessions are batch-calculated **by Moodle's Cron**.
 * A new Session will appear only some time after the last User's tracked activity (this is not a bug; this is needed to correctly estimate the User's Session).
 
-For these reasons, **Online Sessions will be shown in the Register with a delay** (see: [[Online-Session-delay]]).
+For these reasons, **Online Sessions show after a delay** (see: [[Online-Session-delay]]).
 
 
 
