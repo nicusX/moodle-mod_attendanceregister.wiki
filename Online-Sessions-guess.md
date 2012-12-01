@@ -21,7 +21,7 @@ Also, that a Register take account only of the Log entries related to the Tracke
 
 ### Session Timeout parameter
 
-Session Timeout may be configured.
+Session Timeout may be configured in each Attendance Register module instance.
 
 Default is 30 mins. This is an average value usually good, even if overestimates a little the session's duration.
 
