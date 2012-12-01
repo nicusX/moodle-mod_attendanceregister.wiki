@@ -11,15 +11,19 @@ See Releases [[What's New]]
 
 ### ONLINE SESSIONS
 Time spent online is calculated in Sessions.
-Sessions are somehow "guessed" using the Moodle Log entries of the User referring the Courses tracked by the Register.
+A _User's Online Session_ is a span of time spent by the User on online contents, before leaving and returning not before a "long" time.
 
-A _Session Timeout_ is used to calculate User's Sessions. 
+Sessions are somehow "guessed" using the Moodle Log entries.
+
+Moodle Log record only User's actions (clicks on links or buttons), not the time spent by the User viewing a content (a page, a pdf, a video...).
+
+So this Register uses a _Session Timeout_ to guess acutal User's Sessions. 
 
 When less time than _Session Timeout_ elapses between two consecutive Log entries of the same User, the User is considered to be continuously working online.
 
 When longer than _Session Timeout_ elapse (there could be days between two visits) the User is considered to have logged out after ONE HALF the Session Timeout after the first Log entry, and than logged in again at the second.
 
-Please note that a Register consider only the Log entries related to the Tracked Courses (see below), not all the Log entries of the User.
+Also, that a Register take account only of the Log entries related to the Tracked Courses (see below), not all the Log entries of the User.
 
 ### SESSION TIMEOUT
 Session Timeout may be configured.
