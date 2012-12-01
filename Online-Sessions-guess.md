@@ -27,3 +27,5 @@ Default is 30 mins. This is an average value usually good, even if overestimates
 
 If the configured value is too short, real long sessions of work will break down in many shorter sessions.
 On the opposite, if the value set is too long, the module will highly overestimate the sessions.
+
+Please not that Session Timeout used by the Register **has nothing to do** with the Moodle's HTTP session length.
