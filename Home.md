@@ -6,7 +6,7 @@ It actually does not have any "activity" to do, but extends standard Moodle Logg
 Current release is 2.2.1.
 See Releases [[What's New]]
 
-Documentazione in Italiano? [Non c'è](Documentazione-in-italiano)
+Documentazione in Italiano? [Non c'è](https://github.com/nicusX/moodle-mod_attendanceregister/wiki/Documentazione-in-italiano)
 
 # Features
 
@@ -16,7 +16,7 @@ A _User's Online Session_ is a span of time spent by the User on online contents
 
 Sessions are somehow "guessed" using the Moodle Log entries using a _Session Timeout_ parameter that can be changed at in the Register instance configuration.
 
-For more details see: [Online Sessions guess](Online-Sessions-guess)
+For more details see: [Online Sessions guess](https://github.com/nicusX/moodle-mod_attendanceregister/wiki/Online-Sessions-guess)
 
 ### ONLINE SESSIONS CALCULATION AND UPDATING
 * Online Sessions are batch-calculated **by Moodle's Cron**.
