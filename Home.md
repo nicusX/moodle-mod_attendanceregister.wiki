@@ -18,12 +18,12 @@ Sessions are somehow "guessed" using the Moodle Log entries using a _Session Tim
 For more details see: [Online Sessions guess](Online-Sessions-guess)
 
 ### ONLINE SESSIONS CALCULATION AND UPDATING
-* Online Sessions are batch-calculated by a cron task.
-* Also, a new Session will be created only some time after the last User's tracked activity.
+* Online Sessions are batch-calculated **by Moodle's Cron**.
+* A new Session will appear only some time after the last User's tracked activity (this is not a bug; this is needed to correctly estimate the User's Session).
 
 For these reasons, **Online Sessions will be shown in the Register with a delay** (see: [[Online-Session-delay]]).
 
-(this is not a bug; this is needed to correctly estimate the User's Session).
+
 
 ### OFFLINE SESSIONS
 "Offline" work sessions self-certification may be optionally enabled.
