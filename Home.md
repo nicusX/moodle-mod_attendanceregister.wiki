@@ -6,6 +6,8 @@ It actually does not have any "activity" to do, but extends standard Moodle Logg
 Current release is 2.2.1.
 See Releases [[What's New]]
 
+[F.A.Q.](https://github.com/nicusX/moodle-mod_attendanceregister/wiki/F.A.Q.)
+
 Documentazione in Italiano? [Non c'è](https://github.com/nicusX/moodle-mod_attendanceregister/wiki/Documentazione-in-italiano)
 
 # Features
