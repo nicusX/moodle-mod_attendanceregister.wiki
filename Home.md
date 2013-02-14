@@ -22,8 +22,10 @@ They are "guessed" by this module using Moodle Log entries and a _Session Timeou
 For more details see: [Online Sessions guess](https://github.com/nicusX/moodle-mod_attendanceregister/wiki/Online-Sessions-guess)
 
 ### ONLINE SESSIONS CALCULATION AND UPDATING
-* Online Sessions are batch-calculated **by Moodle's Cron**.
+* Online Sessions are batch-calculated **by Moodle's Cron**
 * A new Session will appear only some time after the last User's tracked activity (this is not a bug; this is needed to correctly estimate the User's Session).
+
+Please note that when you create a **new Register instance in a Course already in use** (i.e. with Student's activity), **online Sessions will not appear immediately**, but only after the first Cron run.
 
 For these reasons, **Online Sessions show after a delay** (see: [[Online-Session-delay]]).
 
