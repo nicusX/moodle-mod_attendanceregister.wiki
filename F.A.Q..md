@@ -12,7 +12,7 @@ Consider that:
 
 1. Online Session are detected with a delay, after a time of User's inactivity [Online-Session-delay](Online-Session-delay)
 
-1. Online Session are calculated by Cron. No online Session will show before the next Cron run, regardless of the time elapsed since the last activity of the User. If Cron doesn't run, no Online Session will show, ever.
+1. Online Session are calculated by Cron. No online Session will show before the next Cron run, regardless of the time elapsed since the last activity of the User. 
 
 
 ### I've just installed the Module and created a new instance in a Course already in use (i.e. with previous Student's activity), but no online Session appear
