@@ -3,8 +3,7 @@ Attendance Register is an Activity Module for Moodle 2.x
 The purpose is calculating the time participants spend in a Course or a group of Courses.
 It actually does not have any "activity" to do, but extends standard Moodle Logging and Statistics, introducing the "time spent on Course" concept.
 
-Current release is 2.4.2.
-See Releases [What's New](https://github.com/nicusX/moodle-mod_attendanceregister/blob/master/WHATSNEW.txt)
+Current release is 2.4.2. [What's New](https://github.com/nicusX/moodle-mod_attendanceregister/blob/master/WHATSNEW.txt)
 
 [F.A.Q.](https://github.com/nicusX/moodle-mod_attendanceregister/wiki/F.A.Q.)
 
