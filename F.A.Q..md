@@ -5,6 +5,16 @@ No, it couldn't.
 Attendance Register uses Moodle Logs for evaluating online sessions.
 Using Logs it is not possible to reliably evaluate how long a User worked in a specific activity.
 
-### I've just installed the Module and created a new instance in a Course already in use (i.e. with previous Student's activity), but no online Session appear. Anything wrong?
+### I've installed the Module and created a module instance in a new Course, but it shows no online Session
+Consider that:
+
+1. An Attendance Register module instance, by default, only tracks Student activity in the same Course, not at site level.
+
+1. Online Session are detected with a delay, after a time of User's inactivity [Online-Session-delay](Online-Session-delay)
+
+1. Online Session are calculated by Cron. No online Session will show before the next Cron run, regardless of the time elapsed since the last activity of the User. If Cron doesn't run, no Online Session will show, ever.
+
+
+### I've just installed the Module and created a new instance in a Course already in use (i.e. with previous Student's activity), but no online Session appear
 No. I've to wait the first Cron run for Online Sessions to be calculated.
 Alternatively, you can force recalculation (but forced recalculation behavior could be changed in future versions).
