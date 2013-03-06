@@ -5,8 +5,8 @@ No, it couldn't.
 Attendance Register uses Moodle Logs for evaluating online sessions.
 Using Logs it is not possible to reliably evaluate how long a User worked in a specific activity.
 
-### I've installed the Module and created an instance in a new Course, but it shows no online Session
-Consider that:
+### I've just installed the Module and created an instance in a Course, but it shows no online Session
+Before thinking about errors, consider that:
 
 1. An Attendance Register module instance, by default, only tracks Student activity in the same Course, not at site level.
 
