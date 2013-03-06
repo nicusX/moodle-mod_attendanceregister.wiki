@@ -11,6 +11,9 @@ Documentazione in Italiano? [Non c'è](https://github.com/nicusX/moodle-mod_atte
 
 # Features
 
+Generally speaking, an Attendance Register instance automatically calculate online time spent by Users in the same Course the instance is (or in all Courses of the same Category, or all "meta-linked" Courses, depending on tracking mode. See below).
+It also allow Users to declare (self-certificate) offline activity.
+
 ### ONLINE SESSIONS and SESSION TIMEOUT 
 Time spent online is calculated in Sessions.
 A _User's Online Session_ is a span of time spent by the User on online contents, before leaving and returning only after a "long" time.
