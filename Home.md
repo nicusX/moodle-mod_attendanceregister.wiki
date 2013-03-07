@@ -9,6 +9,11 @@ Current release is 2.4.2. [What's New](https://github.com/nicusX/moodle-mod_atte
 
 Documentazione in Italiano? [Non c'è](https://github.com/nicusX/moodle-mod_attendanceregister/wiki/Documentazione-in-italiano)
 
+# Installation
+
+Attendance Register is an _activity module_.
+Please see Moodle's docs page about [Installing Plugins](http://docs.moodle.org/24/en/Installing_plugins#Installation)
+
 # Features
 
 Generally speaking, an Attendance Register instance automatically calculate online time spent by Users in the same Course the instance is (or in all Courses of the same Category, or all "meta-linked" Courses, depending on tracking mode. See below).
