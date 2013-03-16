@@ -8,7 +8,7 @@ Using Logs it is not possible to reliably evaluate how long a User worked in a s
 ### I've just installed the Module and created an instance in a Course, but it shows no online Session
 Before thinking about errors, consider that:
 
-1. An Attendance Register instance, by default, only tracks Student activity in the **same Course**, not at site level.
+1. An Attendance Register instance, by default, only tracks Student activity in the **same Course**, not at site level. [see Tracked Courses and Tracked Users](../wiki#tracked-courses)
 
 1. Online Session are detected with a delay, after a time of User's inactivity [Online-Session-delay](Online-Session-delay)
 
