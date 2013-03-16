@@ -5,9 +5,14 @@ This delay is due to two factors:
 
 This is to avoid false Session timing due to User hopping between tracked and not tracked Courses.
 
-The rule is the following.
-An Online Session will not be calculated until all the following conditions met:
+The exact rule is the following:
+
+* An Online Session will not be calculated until all the following conditions met:
+
 1. User _Current Login_ (the last Login event recorded for the User) is older than Register's SessionTimeout
+
 1. User's last Log entry in any of the Courses tracked by the Register is older than SessionTimeout.
+
 1. The first Cron run occurs
+
 1. At least 5 mins passed since the last Session updates (if Cron is scheduled more frequently than 5 mins)
