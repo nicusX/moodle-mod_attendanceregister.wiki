@@ -8,3 +8,6 @@ You can base your translation on the English language file included in the modul
 Every string you can't find in this file is taken from Moodle general strings. You have nothing to do to translate them (they are automatically translated if you install language pack in your site and switch user/site-default language).
 
 Also date/time formatting uses internal Moodle date formatting functions. So you have nothing to do to translate it too.
+
+**If you make a translation of this module in your language, please share it. I'll include it in module distribution**. 
+Thanks
