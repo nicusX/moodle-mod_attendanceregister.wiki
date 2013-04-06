@@ -107,6 +107,14 @@ Printable versions are special version of Users list and User's detail pages, fo
 Also, some data shortened in standard view is fully shown in printable version.
 Please also note that buttons disappear when printed :)
 
+## ACTIVITY COMPLETION TRACKING
+**Since rel.2.4.3**
+Attendance Register supports activity completion tracking by user view and by custom completion condition: minimum time tracked by the module.
+
+Minimum time is expressed in minutes.
+
+**Total** tracked time (i.e. online total time + offline time, if enabled) will be used for completion.
+
 ## CAPABILITIES
 This Activity Module defines these custom Capabilities:
 
