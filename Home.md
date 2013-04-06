@@ -133,3 +133,7 @@ This Activity Module defines these custom Capabilities:
 * **mod/attendanceregister:recalcsessions** (Default: Allow for Teachers, Managers and Admins) Allow to force-Recalculate online Sessions. If a User may view other's Sessions ("mod/attendanceregister:viewotherregisters") may recalculate for all Users, otherwise may recalculate only his/her own  sessions.
 
 * **mod/attendanceregister:addotherofflinesess** **(New in rel.2.2.1)** (Default: Disabled for all) Allow submitting an Offline Session for another User. "mod/attendanceregister:viewotherregisters" is also needed, to view the other's session before deleting it
+
+## KNOWN ISSUES
+This module (as many other standard modules) is affected by a Moodle known bug: https://tracker.moodle.org/browse/MDL-38315 
+I hope it will be soon fixed.
