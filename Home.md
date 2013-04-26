@@ -9,7 +9,8 @@ It actually does not have any "activity" to do, but extends standard Moodle Logg
 * (IT) Documentazione in Italiano? [Non c'è](https://github.com/nicusX/moodle-mod_attendanceregister/wiki/Documentazione-in-italiano)
 
 Please note that this module is not related to [Attendance module](http://docs.moodle.org/24/en/Attendance_module).
-This module automatically calculates time spent online in Moodle courses, while Attendance module allow teachers to explicitly certify attendance to "offline" classes.
+The two plugins are completely different:
+_Attendance Register_ (this module) automatically calculates time spent online in Moodle courses, while _Attendance_ module allow teachers to explicitly certify attendance to "offline" classes.
 
 # Installation
 
