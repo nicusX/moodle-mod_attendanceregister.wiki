@@ -1,7 +1,7 @@
 (This page is a work in progress)
 
 ### How do I install Attendance register?
-[RTFMF ;)](https://github.com/nicusX/moodle-mod_attendanceregister/wiki#installation)
+This is an Activity Module, so [RTFM :)](http://docs.moodle.org/24/en/Installing_plugins#Installation)
 
 ### Could Attendance Register track the time spent by the users on a specific Activity or Resource?
 No, it couldn't.
