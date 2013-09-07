@@ -1,5 +1,8 @@
 (This page is a work in progress)
 
+### How do I install Attendance register?
+[RTFMF ;)](https://github.com/nicusX/moodle-mod_attendanceregister/wiki#installation)
+
 ### Could Attendance Register track the time spent by the users on a specific Activity or Resource?
 No, it couldn't.
 Attendance Register uses Moodle Logs for evaluating online sessions.
