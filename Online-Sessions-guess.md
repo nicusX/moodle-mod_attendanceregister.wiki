@@ -10,6 +10,10 @@ Moodle records the action of the User opening the video and no other action for 
 
 We have no way to know if the User had actually viewed the video or if he shut the browser off and returned after 20 minutes.
 
+### The Goal
+
+The idea is to have a reasonable guess of the time spent online, for **never underestimating** the actual time, considering acceptable a slight overestimate.
+
 ### The Rule
 
 So the Register uses this rules to guess Online Sessions:
