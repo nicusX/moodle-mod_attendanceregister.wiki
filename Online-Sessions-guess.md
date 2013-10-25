@@ -19,6 +19,13 @@ So the Register uses this rules to guess Online Sessions:
 
 Also, that a Register take account only of the Log entries related to the Tracked Courses (see below), not all the Log entries of the User.
 
+### Logout 
+
+Any Logout event in the Moodle's Log is ignored. 
+
+User may leave the site with an explicit logout, just leaving the site or closing the browser.
+If Logout event would be considered, Online Sessions of users doing explicit logout would be statistically underestimated compared to users not doing logout.
+
 ### Session Timeout parameter
 
 Session Timeout may be configured in each Attendance Register module instance.
