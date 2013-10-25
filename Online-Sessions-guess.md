@@ -38,3 +38,7 @@ If set to a value too short, long sessions of work (eg. viewing a long video, re
 On the opposite, if the value is too long, the module will highly overestimate the sessions (with a timeout of 1 hour, if the user peek at a course for 5 minutes, a session of about 35 will be recorded)
 
 Please note that Session Timeout parameter used by the Register **has nothing to do** with the Moodle's HTTP session length.
+
+### Credits
+
+The idea of Sessions estimate based on Moodle's logs, based on a Session Timeout, is taken from the Register Module for Moodle 1.x, originally created by Domenico Pontari (fairsayan@gmail.com).
