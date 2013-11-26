@@ -3,7 +3,9 @@ This delay is due to two factors:
 * Sessions are updated by Moodle Cron
 * The last session of a User is not calculated until a given time passes after the last User's action 
 
-This is to avoid false Session timing due to User hopping between tracked and not tracked Courses.
+This is not by mistake.
+To avoid miscalculations and need to continuously updating session and aggregates (total times) while a user is online, new Sessions are created only when they are considered over for sure. 
+A new Session cannot be considered over for sure until waiting some time after the last user's logged action (and after waiting the next cron run).
 
 The exact rule is the following:
 
