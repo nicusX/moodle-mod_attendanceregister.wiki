@@ -59,7 +59,7 @@ After that Moodle has no way to know if the user is still reading the slides or 
 Moodle just knows when he/she comes back for viewing another course page or file.
 
 AttendanceRegister _guesses_ online Session comparing time between consecutive recorded user's actions (Log entries) and the Session Timeout. 
-If longer than Session Timeout passes between opening a file and viewing the next Moodle page, AttendanceRegister consider the user "has gone for lunch" some time after the the last contact, for opening the file (one-half Session Timeout, to be more exact).
+If longer than Session Timeout passes between opening a file and viewing the next Moodle page, AttendanceRegister consider the user "has gone for lunch" some time (one-half the Session Timeout, to be more exact) after the the last contact, i.e. opening the file.
 
 You may set a long Session Timeout (currently max 60 mins), but this will cause to widely overestimate shorter sessions.
 One-half Session Timeout is always added as a "statistical bonus", after the last user's contact of every Session. 60 minutes means adding 30 mins to **every** session, regardless the user spent one hour or half a minute online.
