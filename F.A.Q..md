@@ -49,14 +49,14 @@ If you sum the total time recorded by the 2 Register you are going to say that t
 Now put another Register instance, either in Course A or B, and set as "Category mode" (same Session Timeout).
 The Category-mode register will estimate for the same User about 1 hour of online time: this is the correct data.
 
-### My course contains very long slide files, taking 1 or 2 hours for reading.
-Students complain that AttendanceRegister doesn't track the time they spend watching slides (or any other file taking long time).
+### My course contains very long slide files, taking 1 or 2 hours for reading. Students complain that AttendanceRegister doesn't track the time they actually spend watching slides.
 
-This is due to the way AttendanceRegister measure time spent online.
+This is due to [the way AttendanceRegister measure time spent online](Online-Sessions-guess).
 It is based on user's actions recorded by Moodle, on the server, in Log.
 
 When a user open a file (pdf, ppt...etc) the browser calls Moodle just once, for opening file. 
-After the opening, Moodle has no way to know if the user is still reading the slides or has gone for lunch, until he comes back for opening a new file or viewing a new Moodle page.
+After that Moodle has no way to know if the user is still reading the slides or has gone for lunch.
+Moodle just knows when he/she comes back for viewing another course page or file.
 
 AttendanceRegister _guesses_ online Session comparing time between consecutive recorded user's actions (Log entries) and the Session Timeout. 
 If longer than Session Timeout passes between opening a file and viewing the next Moodle page, AttendanceRegister consider the user "has gone for lunch" some time after the the last contact, for opening the file (one-half Session Timeout, to be more exact).
