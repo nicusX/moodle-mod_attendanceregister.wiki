@@ -22,7 +22,8 @@ Before thinking about errors, consider that:
 
 ### I've just installed the Module and created a new instance in a Course already in use (i.e. with previous Student's activity), but no online Session appear
 No. I've to wait the first Cron run for Online Sessions to be calculated.
-Alternatively, you can force recalculation (but forced recalculation behavior could be changed in future versions).
+
+Optionally, you may force recalculation (but forced recalculation could be removed in future versions, as it is misleading for many users).
 
 ### Why the online recorded time by a "Category" mode Register doesn't match the sum of the time recorded by all "Course" mode Register instances I put in all Courses of the Category?  (a.k.a. "Why you should never sum total time recorded by Register instance in related Courses")
 
