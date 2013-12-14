@@ -70,6 +70,8 @@ The only advice is to split very long slide files into smaller chunks, requiring
 
 ### I've installed AttendanceRegister. I can see it in Site Administration > Plugins > Activity modules > Manages activities, but I can't find any config page
 
-AttendanceRegister is an Activity module and has no global configuration. It is configured per-instance.
+AttendanceRegister has no global configuration. 
+
+It is an Activity module, configured _per-instance_.
 
 After installing, add an instance to the course you want to monitor and configure it.
