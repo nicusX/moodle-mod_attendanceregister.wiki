@@ -67,3 +67,9 @@ One-half Session Timeout is always added as a "statistical bonus", after the las
 There is no easy solution.
 
 The only advice is to split very long slide files into smaller chunks, requiring no more than 20-30 minutes. This will help student's attention span too ;)
+
+### I've installed AttendanceRegister. I can see it in Site Administration > Plugins > Activity modules > Manages activities, but I can't find any config page
+
+AttendanceRegister is an Activity module and has no global configuration. It is configured per-instance.
+
+After installing, add an instance to the course you want to monitor and configure it.
