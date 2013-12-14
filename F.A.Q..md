@@ -1,7 +1,7 @@
 (This page is a work in progress)
 
 ### How do I install Attendance register?
-This is an Activity Module, so [RTFM :)](http://docs.moodle.org/24/en/Installing_plugins#Installation)
+This is an Activity Module, so [RTFM](http://docs.moodle.org/25/en/Installing_plugins#Installation) :)
 
 ### Could Attendance Register track the time spent by the users on a specific Activity or Resource?
 No, it couldn't.
@@ -48,3 +48,21 @@ The same for Register in Course B, and the two sessions will mostly overlap.
 If you sum the total time recorded by the 2 Register you are going to say that the user spend about 2 hours online, but this is not true.
 Now put another Register instance, either in Course A or B, and set as "Category mode" (same Session Timeout).
 The Category-mode register will estimate for the same User about 1 hour of online time: this is the correct data.
+
+### My course contains very long slide files, taking 1 or 2 hours for reading.
+Students complain that AttendanceRegister doesn't track the time they spend watching slides (or any other file taking long time).
+
+This is due to the way AttendanceRegister measure time spent online.
+It is based on user's actions recorded by Moodle, on the server, in Log.
+
+When a user open a file (pdf, ppt...etc) the browser calls Moodle just once, for opening file. 
+After the opening, Moodle has no way to know if the user is still reading the slides or has gone for lunch, until he comes back for opening a new file or viewing a new Moodle page.
+
+AttendanceRegister _guesses_ online Session comparing time between consecutive recorded user's actions (Log entries) and the Session Timeout. 
+If longer than Session Timeout passes between opening a file and viewing the next Moodle page, AttendanceRegister consider the user "has gone for lunch" some time after the the last contact, for opening the file (one-half Session Timeout, to be more exact).
+
+You may set a long Session Timeout (currently max 60 mins), but this will cause to widely overestimate shorter sessions.
+One-half Session Timeout is always added as a "statistical bonus", after the last user's contact of every Session. 60 minutes means adding 30 mins to **every** session, regardless the user spent one hour or half a minute online.
+
+There is no easy solution.
+The only advice is to split very long slide files into smaller chunks, requiring no more than 20-30 minutes. This would help students attention span too ;)
