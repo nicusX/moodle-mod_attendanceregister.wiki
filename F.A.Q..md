@@ -1,7 +1,10 @@
 (This page is a work in progress)
 
-### How do I install Attendance register?
+### How do I install Attendance Register?
 This is an Activity Module, so [RTFM](http://docs.moodle.org/25/en/Installing_plugins#Installation) :)
+
+### How do I add an Attendance Register to a Course?
+Again, this is an Activity Module. So you may add an instance of Attendance Register to your course the same way you add any other activity (like Forum, Quiz, Attendance...)
 
 ### Could Attendance Register track the time spent by the users on a specific Activity or Resource?
 No, it couldn't.
