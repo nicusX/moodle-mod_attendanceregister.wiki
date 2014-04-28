@@ -128,9 +128,9 @@ This Activity Module defines these custom Capabilities:
 
 * **mod/attendanceregister:viewotherregisters** (Default: Allow for Teachers and Admins)  Allow to view other User's Sessions and the list of tracked Users
 
-* **mod/attendanceregister:addownofflinesess** (Default: Allow for all roles) Determine if the User may insert his/her own Offline Sessions. Note that adding Offline Sessions is explicitely disallowed when "Logged in as..." another User
+* **mod/attendanceregister:addownofflinesess** (Default: Allow for all roles) Determine if the User may insert his/her own Offline Sessions. Note that adding Offline Sessions is explicitly disallowed when "Logged in as..." another User
 
-* **mod/attendanceregister:addownofflinesess** (Default: Allow for Students) Allow deleting an Offline Session he/she previously entered.
+* **mod/attendanceregister:deleteownofflinesess** (Default: Allow for Students) Allow deleting an Offline Session he/she previously entered.
 
 * **mod/attendanceregister:deleteotherofflineses**s (Default: Disabled for all) Allow deleting an Offline Session of another User ("mod/attendanceregister:viewotherregisters" is also needed, to view the other's session before deleting it)
 
