@@ -4,7 +4,7 @@ The purpose is calculating the time participants spend in a Course or a group of
 It actually does not have any "activity" to do, but extends standard Moodle Logging and Statistics, introducing the "time spent on Course" concept.
 
 * Current release is 2013.09.07.01 [What's New](https://github.com/nicusX/moodle-mod_attendanceregister/blob/master/WHATSNEW.txt)
-* [Moodle 2.7 compatibility]
+* [Moodle 2.7 compatibility](https://github.com/nicusX/moodle-mod_attendanceregister/wiki/Moodle-2.7-Compatiblity)
 * [F.A.Q.](https://github.com/nicusX/moodle-mod_attendanceregister/wiki/F.A.Q.)
 * [Module language support and translations](https://github.com/nicusX/moodle-mod_attendanceregister/wiki/languages)
 * (IT) Documentazione in Italiano? [Non c'è](https://github.com/nicusX/moodle-mod_attendanceregister/wiki/Documentazione-in-italiano)
