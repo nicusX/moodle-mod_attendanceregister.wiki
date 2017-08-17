@@ -1,9 +1,11 @@
 ---
+
 **THIS IS NO LONGER THE MAIN REPO FOR THIS PROJECT**
 
 Documentation may be outdated, issues and PR will be ignored.
 
 Please, refer to https://github.com/CinecaElearning/moodle-mod_attendanceregister  as master repo,
+
 ---
 
 
