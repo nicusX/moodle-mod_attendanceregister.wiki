@@ -4,7 +4,7 @@
 
 Documentation may be outdated, issues and PR will be ignored.
 
-Please, refer to https://github.com/CinecaElearning/moodle-mod_attendanceregister  as master repo,
+Please, refer to https://github.com/CinecaElearning/moodle-mod_attendanceregister  as master repo.
 
 ---
 
