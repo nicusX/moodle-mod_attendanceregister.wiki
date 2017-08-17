@@ -1,3 +1,12 @@
+---
+**THIS IS NO LONGER THE MAIN REPO FOR THIS PROJECT**
+
+Documentation may be outdated, issues and PR will be ignored.
+
+Please, refer to https://github.com/CinecaElearning/moodle-mod_attendanceregister  as master repo,
+---
+
+
 Attendance Register is an Activity Module for Moodle 2.x 
 
 The purpose is calculating the time participants spend in a Course or a group of Courses.
